@@ -1,0 +1,50 @@
+[
+  {
+    "termId": 7,
+    "slug": "beneficios",
+    "name": "Beneficios y Usos",
+    "parent": null
+  },
+  {
+    "termId": 1,
+    "slug": "blog",
+    "name": "Blog",
+    "parent": null
+  },
+  {
+    "termId": 9,
+    "slug": "consejos",
+    "name": "Consejos de Sueño y Bienestar en el Embarazo",
+    "parent": null
+  },
+  {
+    "termId": 8,
+    "slug": "cuidado",
+    "name": "Cuidado y Mantenimiento",
+    "parent": null
+  },
+  {
+    "termId": 3,
+    "slug": "curiosidades",
+    "name": "Curiosidades",
+    "parent": null
+  },
+  {
+    "termId": 4,
+    "slug": "mejores-marcas",
+    "name": "Mejores Marcas",
+    "parent": null
+  },
+  {
+    "termId": 5,
+    "slug": "resenas",
+    "name": "Reseñas",
+    "parent": null
+  },
+  {
+    "termId": 6,
+    "slug": "tipos-de-almohadas",
+    "name": "Tipos de Almohadas",
+    "parent": null
+  }
+]

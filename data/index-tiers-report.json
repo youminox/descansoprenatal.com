@@ -1,0 +1,1500 @@
+{
+  "total": 674,
+  "posts": 669,
+  "pages": 5,
+  "byTier": {
+    "A": 313,
+    "B": 4,
+    "C": 357
+  },
+  "postsByTier": {
+    "A": 308,
+    "B": 4,
+    "C": 357
+  },
+  "byCategory": {
+    "curiosidades": {
+      "A": 145,
+      "B": 4,
+      "C": 0,
+      "total": 149
+    },
+    "tipos-de-almohadas": {
+      "A": 57,
+      "B": 0,
+      "C": 152,
+      "total": 209
+    },
+    "beneficios": {
+      "A": 21,
+      "B": 0,
+      "C": 0,
+      "total": 21
+    },
+    "cuidado": {
+      "A": 40,
+      "B": 0,
+      "C": 30,
+      "total": 70
+    },
+    "consejos": {
+      "A": 45,
+      "B": 0,
+      "C": 175,
+      "total": 220
+    }
+  },
+  "gscProtectedCount": 73,
+  "tierBList": [
+    {
+      "path": "/curiosidades/como-no-me-debo-sentar-si-estoy-embarazada-2/",
+      "canonicalTargetPath": "/curiosidades/como-no-me-debo-sentar-si-estoy-embarazada/",
+      "reason": "exact-dup-2->/curiosidades/como-no-me-debo-sentar-si-estoy-embarazada/"
+    },
+    {
+      "path": "/curiosidades/cuando-se-empieza-a-notar-la-barriga-del-bebe/",
+      "canonicalTargetPath": "/curiosidades/cuando-se-empieza-a-notar-la-barriga-de-embarazada/",
+      "reason": "near-dup(s=0.80,t=0.80)->/curiosidades/cuando-se-empieza-a-notar-la-barriga-de-embarazada/"
+    },
+    {
+      "path": "/curiosidades/cuantas-horas-debe-dormir-una-mujer-embarazada/",
+      "canonicalTargetPath": "/curiosidades/cuantas-horas-debe-dormir-en-el-embarazo/",
+      "reason": "near-dup(s=0.80,t=0.63)->/curiosidades/cuantas-horas-debe-dormir-en-el-embarazo/"
+    },
+    {
+      "path": "/curiosidades/que-pasa-si-me-levanto-mal-de-la-cama-en-el-embarazo-2/",
+      "canonicalTargetPath": "/curiosidades/que-pasa-si-me-levanto-mal-de-la-cama-en-el-embarazo/",
+      "reason": "exact-dup-2->/curiosidades/que-pasa-si-me-levanto-mal-de-la-cama-en-el-embarazo/"
+    }
+  ],
+  "tierCList": [
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ergonomica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ortopedica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-antialergica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-compacta-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ajustable-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-desarmable-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-multiusos-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ergonomica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ortopedica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-antialergica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-compacta-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ajustable-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-desarmable-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-multiusos-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ergonomica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ortopedica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-antialergica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-compacta-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ajustable-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-desarmable-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-multiusos-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ergonomica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ortopedica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-antialergica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-compacta-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ajustable-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-desarmable-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-multiusos-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ergonomica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-em/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ortopedica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-tecnicas-de-relajacion-muscular-p/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-antialergica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bie/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ajustable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-e/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-desarmable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-emb/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-multiusos-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el-embara/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ergonomica-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ortopedica-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideal/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-antialergica-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-qu/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-compacta-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-ajustable-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-embarazo/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-desarmable-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-embarazada/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-c-multiusos-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:c"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mej/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ergonomica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-id/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ortopedica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-antialergica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cuerpo/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-compacta-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el-embara/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ajustable-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-embaraz/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-desarmable-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-sin-estr/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-multiusos-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayudan-a-dormir/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ergonomica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ortopedica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-antialergica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sue/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-compacta-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-embara/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cuerpo-embarazada/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-desarmable-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-multiusos-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazad/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ergonomica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ortopedica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-p/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-antialergica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayudan-a-dormir-mejor/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-compacta-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cuerpo/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ajustable-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-desarmable-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideal/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-multiusos-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bie/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ergonomica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-embarazo/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ortopedica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-antialergica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el-e/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-compacta-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cuerpo-embarazada/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ajustable-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-desarmable-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-e/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-multiusos-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el-embarazo/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ergonomica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormi/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ortopedica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cue/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mej/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-antialergica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-si/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-compacta-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ajustable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sueno-en/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-desarmable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazad/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-multiusos-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-ergonomica-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sueno-en-el-embara/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embaraza/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-u-antialergica-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:u"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-par/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/cuidado/como-usar-fundas-protectoras-para-mantener-tu-almohada-como-nueva-y-como-evitar-que-tu-almohada-prenatal-se-aplaste-con-el-tiempo-con-ayuda-de-como-coser-tu-propia-funda-para-almohada-prenatal-en-casa/",
+      "reason": "stuffed-variant:cuidado::usar-fundas-protectoras-para-mantener-tu"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-antialergica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienesta/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-compacta-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-emb/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-ajustable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazad/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-desarmable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazadas-antes/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-multiusos-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-antialergica-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embaraz/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-e/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/cuidado/como-consejos-para-desinfectar-almohadas-prenatales-despues-del-parto-y-mejores-practicas-para-conservar-la-firmeza-de-tu-almohada-de-embarazo-con-ayuda-de-como-coser-tu-propia-funda-para-almohada-pre/",
+      "reason": "stuffed-variant:cuidado::desinfectar-almohadas-prenatales-despues-del-parto"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-ajustable-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el-embarazo/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-desarmable-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el-embarazo/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-j-multiusos-de-latex-para-embarazadas/",
+      "reason": "matrix-variant:j"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-como-usar-aceites-esenciales-para-dorm/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/cuidado/como-lavar-correctamente-una-almohada-para-embarazadas-sin-danarla-y-recuperar-la-forma-original-de-una-almohada-para-embarazadas-con-ayuda-de-cuantas-fundas-necesitas-para-una-almohada-de-cuerpo-comp/",
+      "reason": "stuffed-variant:cuidado::lavar-correctamente-una-almohada-para-embarazadas"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazadas-an/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-suen/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/cuidado/como-quitar-manchas-dificiles-de-tu-almohada-prenatal-en-casa-y-mejores-practicas-para-conservar-la-firmeza-de-tu-almohada-de-embarazo-con-ayuda-de-como-coser-tu-propia-funda-para-almohada-prenatal-en/",
+      "reason": "stuffed-variant:cuidado::quitar-manchas-dificiles-de-tu-almohada"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sueno-en/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazadas-ant/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-si/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/cuidado/como-como-secar-una-almohada-de-embarazo-sin-deformarla-y-formas-de-prolongar-la-vida-util-de-una-almohada-de-embarazo-con-ayuda-de-beneficios-de-usar-fundas-con-cremallera-en-almohadas-prenatales/",
+      "reason": "stuffed-variant:cuidado::secar-una-almohada-de-embarazo-sin"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el-embaraz/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-e/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayudan-a-dormir-mejor/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-e/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embaraza/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-embarazo/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/cuidado/como-lavar-una-almohada-para-embarazadas-con-espuma-viscoelastica-y-errores-comunes-que-danan-la-estructura-de-almohadas-prenatales-con-ayuda-de-mejores-fundas-transpirables-para-almohadas-de-embarazo/",
+      "reason": "stuffed-variant:cuidado::lavar-una-almohada-para-embarazadas-con"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-emba/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/cuidado/como-como-guardar-una-almohada-prenatal-cuando-no-se-esta-usando-y-mejores-practicas-para-conservar-la-firmeza-de-tu-almohada-de-embarazo-con-ayuda-de-como-elegir-una-funda-adecuada-para-tu-almohada-p/",
+      "reason": "stuffed-variant:cuidado::guardar-una-almohada-prenatal-cuando-no"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-embaraza/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-ejercicios-suaves-antes-de-dor/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embara/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/cuidado/como-evitar-malos-olores-en-almohadas-de-embarazo-durante-el-uso-prolongado-y-como-evitar-que-tu-almohada-prenatal-se-aplaste-con-el-tiempo-con-ayuda-de-beneficios-de-usar-fundas-con-cremallera-en-alm/",
+      "reason": "stuffed-variant:cuidado::evitar-malos-olores-en-almohadas-de"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el-embarazo/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sueno-en-el-embarazo/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el-e/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/cuidado/como-frecuencia-recomendada-para-lavar-almohadas-de-embarazo-y-errores-comunes-que-danan-la-estructura-de-almohadas-prenatales-con-ayuda-de-como-coser-tu-propia-funda-para-almohada-prenatal-en-casa/",
+      "reason": "stuffed-variant:cuidado::frecuencia-recomendada-para-lavar-almohadas-de"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-e/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sue/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/cuidado/como-lavar-correctamente-una-almohada-para-embarazadas-sin-danarla-y-como-evitar-que-tu-almohada-prenatal-se-aplaste-con-el-tiempo-con-ayuda-de-como-cambiar-la-funda-de-una-almohada-tipo-u-para-embara/",
+      "reason": "stuffed-variant:cuidado::lavar-correctamente-una-almohada-para-embarazadas"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazadas-an/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazadas-antes-de-d/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-c/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-emb/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-e/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazad/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/cuidado/como-evitar-malos-olores-en-almohadas-de-embarazo-durante-el-uso-prolongado-y-mantener-tu-almohada-fresca-y-libre-de-humedad-durante-el-embarazo-con-ayuda-de-beneficios-de-usar-fundas-con-cremallera-e/",
+      "reason": "stuffed-variant:cuidado::evitar-malos-olores-en-almohadas-de"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-idea/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-e/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazad/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-embarazadas/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazada/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/cuidado/como-quitar-manchas-dificiles-de-tu-almohada-prenatal-en-casa-y-detectar-cuando-cambiar-tu-almohada-de-embarazo-por-una-nueva-con-ayuda-de-materiales-ideales-para-fundas-de-almohadas-para-embarazadas/",
+      "reason": "stuffed-variant:cuidado::quitar-manchas-dificiles-de-tu-almohada"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-embara/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-sin-est/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-sin/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-embar/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-embarazada/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-antialergica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix2-variant:antialergica"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-embarazo/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/cuidado/como-recomendaciones-para-el-lavado-a-mano-de-almohadas-para-embarazadas-y-usar-bolsas-de-almacenamiento-para-proteger-almohadas-prenatales-con-ayuda-de-ventajas-de-usar-fundas-lavables-en-almohadas-p/",
+      "reason": "stuffed-variant:cuidado::recomendaciones-para-el-lavado-a-mano"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-compacta-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix2-variant:compacta"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embaraza/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-desarmable-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix2-variant:desarmable"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el-e/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-multiusos-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix2-variant:multiusos"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ergonomica-de-algodon-para-embarazadas/",
+      "reason": "matrix2-variant:ergonomica"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cuerpo-em/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ortopedica-de-algodon-para-embarazadas/",
+      "reason": "matrix2-variant:ortopedica"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ide/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-antialergica-de-algodon-para-embarazadas/",
+      "reason": "matrix2-variant:antialergica"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-compacta-de-algodon-para-embarazadas/",
+      "reason": "matrix2-variant:compacta"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ajustable-de-algodon-para-embarazadas/",
+      "reason": "matrix2-variant:ajustable"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/cuidado/como-recomendaciones-para-el-lavado-a-mano-de-almohadas-para-embarazadas-y-proteccion-contra-acaros-en-almohadas-de-uso-prenatal-con-ayuda-de-beneficios-de-usar-fundas-con-cremallera-en-almohadas-pren/",
+      "reason": "stuffed-variant:cuidado::recomendaciones-para-el-lavado-a-mano"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-desarmable-de-algodon-para-embarazadas/",
+      "reason": "matrix2-variant:desarmable"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-em/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayuda/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-multiusos-de-algodon-para-embarazadas/",
+      "reason": "matrix2-variant:multiusos"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ay/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ergonomica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix2-variant:ergonomica"
+    },
+    {
+      "path": "/cuidado/como-como-secar-una-almohada-de-embarazo-sin-deformarla-y-como-almacenar-correctamente-tu-almohada-de-embarazo-con-ayuda-de-como-elegir-una-funda-adecuada-para-tu-almohada-prenatal/",
+      "reason": "stuffed-variant:cuidado::secar-una-almohada-de-embarazo-sin"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-beneficios-de-la-meditacion-guiada-en-embarazadas-antes-de-dormir-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mej/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ortopedica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix2-variant:ortopedica"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-antialergica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix2-variant:antialergica"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cuerpo-embarazada/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/cuidado/como-lavar-una-almohada-para-embarazadas-con-espuma-viscoelastica-y-mantener-tu-almohada-fresca-y-libre-de-humedad-durante-el-embarazo-con-ayuda-de-mejores-fundas-transpirables-para-almohadas-de-embar/",
+      "reason": "stuffed-variant:cuidado::lavar-una-almohada-para-embarazadas-con"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el-embarazo/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ajustable-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix2-variant:ajustable"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el-em/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-desarmable-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix2-variant:desarmable"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sueno/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-multiusos-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix2-variant:multiusos"
+    },
+    {
+      "path": "/cuidado/como-como-guardar-una-almohada-prenatal-cuando-no-se-esta-usando-y-proteccion-contra-acaros-en-almohadas-de-uso-prenatal-con-ayuda-de-ventajas-de-usar-fundas-lavables-en-almohadas-para-embarazadas/",
+      "reason": "stuffed-variant:cuidado::guardar-una-almohada-prenatal-cuando-no"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-embar/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ergonomica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix2-variant:ergonomica"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-emba/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ortopedica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix2-variant:ortopedica"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/cuidado/como-recomendaciones-para-el-lavado-a-mano-de-almohadas-para-embarazadas-y-usar-bolsas-de-almacenamiento-para-proteger-almohadas-prenatales-con-ayuda-de-cuantas-fundas-necesitas-para-una-almohada-de-c/",
+      "reason": "stuffed-variant:cuidado::recomendaciones-para-el-lavado-a-mano"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-compacta-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix2-variant:compacta"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ajustable-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix2-variant:ajustable"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mej/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-desarmable-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix2-variant:desarmable"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayudan/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/cuidado/como-quitar-manchas-dificiles-de-tu-almohada-prenatal-en-casa-y-mejores-practicas-para-conservar-la-firmeza-de-tu-almohada-de-embarazo-con-ayuda-de-ventajas-de-usar-fundas-lavables-en-almohadas-para-e/",
+      "reason": "stuffed-variant:cuidado::quitar-manchas-dificiles-de-tu-almohada"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-multiusos-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix2-variant:multiusos"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-em/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ergonomica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix2-variant:ergonomica"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-suen/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-antialergica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix2-variant:antialergica"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-compacta-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix2-variant:compacta"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante-el-emba/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ajustable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix2-variant:ajustable"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-embarazadas/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/cuidado/como-quitar-manchas-dificiles-de-tu-almohada-prenatal-en-casa-y-recuperar-la-forma-original-de-una-almohada-para-embarazadas-con-ayuda-de-materiales-ideales-para-fundas-de-almohadas-para-embarazadas/",
+      "reason": "stuffed-variant:cuidado::quitar-manchas-dificiles-de-tu-almohada"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayudan-a/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-multiusos-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix2-variant:multiusos"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-e/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ergonomica-de-latex-para-embarazadas/",
+      "reason": "matrix2-variant:ergonomica"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-sin-e/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ortopedica-de-latex-para-embarazadas/",
+      "reason": "matrix2-variant:ortopedica"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-sin/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-antialergica-de-latex-para-embarazadas/",
+      "reason": "matrix2-variant:antialergica"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sueno-en-e/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-compacta-de-latex-para-embarazadas/",
+      "reason": "matrix2-variant:compacta"
+    },
+    {
+      "path": "/cuidado/como-quitar-manchas-dificiles-de-tu-almohada-prenatal-en-casa-y-proteccion-contra-acaros-en-almohadas-de-uso-prenatal-con-ayuda-de-materiales-ideales-para-fundas-de-almohadas-para-embarazadas/",
+      "reason": "stuffed-variant:cuidado::quitar-manchas-dificiles-de-tu-almohada"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-ajustable-de-latex-para-embarazadas/",
+      "reason": "matrix2-variant:ajustable"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-viscoelasticas-desarmable-de-latex-para-embarazadas/",
+      "reason": "matrix2-variant:desarmable"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayudan-a/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ergonomica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cuerpo/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ortopedica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-embarazadas/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-antialergica-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/cuidado/como-lavar-una-almohada-para-embarazadas-con-espuma-viscoelastica-y-detectar-cuando-cambiar-tu-almohada-de-embarazo-por-una-nueva-con-ayuda-de-como-coser-tu-propia-funda-para-almohada-prenatal-en-casa/",
+      "reason": "stuffed-variant:cuidado::lavar-una-almohada-para-embarazadas-con"
+    },
+    {
+      "path": "/consejos/como-como-reducir-los-despertares-nocturnos-en-el-embarazo-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el-embara/",
+      "reason": "stuffed-variant:consejos::reducir-los-despertares-nocturnos-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-compacta-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-beneficios-de-las-infusiones-relajante/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ajustable-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embaraz/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-desarmable-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/cuidado/como-como-guardar-una-almohada-prenatal-cuando-no-se-esta-usando-y-formas-de-prolongar-la-vida-util-de-una-almohada-de-embarazo-con-ayuda-de-como-elegir-una-funda-adecuada-para-tu-almohada-prenatal/",
+      "reason": "stuffed-variant:cuidado::guardar-una-almohada-prenatal-cuando-no"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-importancia-del-sueno-profundo-para-el-desarrollo-del-bebe-usando-tecnicas-como-estiramientos-nocturnos-para-relajar-el-cuer/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-multiusos-de-viscoelastica-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-su/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ergonomica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-embarazadas/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ortopedica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sueno-en-el-embaraz/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/cuidado/como-lavar-una-almohada-para-embarazadas-con-espuma-viscoelastica-y-como-evitar-que-tu-almohada-prenatal-se-aplaste-con-el-tiempo-con-ayuda-de-mejores-fundas-transpirables-para-almohadas-de-embarazo/",
+      "reason": "stuffed-variant:cuidado::lavar-una-almohada-para-embarazadas-con"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-antialergica-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-tecnicas-de-relajacion-muscular-para-embarazadas-antes-de-dorm/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-compacta-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayudan-a-dormir-mejor/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ajustable-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/cuidado/como-lavar-correctamente-una-almohada-para-embarazadas-sin-danarla-y-proteccion-contra-acaros-en-almohadas-de-uso-prenatal-con-ayuda-de-fundas-impermeables-protegen-realmente-tu-almohada-de-emb/",
+      "reason": "stuffed-variant:cuidado::lavar-correctamente-una-almohada-para-embarazadas"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-desarmable-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embaraz/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-multiusos-de-algodon-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-posturas-de-yoga-para-embarazadas-que-ayudan-a-dormir-m/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/cuidado/como-como-guardar-una-almohada-prenatal-cuando-no-se-esta-usando-y-mejores-practicas-para-conservar-la-firmeza-de-tu-almohada-de-embarazo-con-ayuda-de-como-cambiar-la-funda-de-una-almohada-tipo-u-para/",
+      "reason": "stuffed-variant:cuidado::guardar-una-almohada-prenatal-cuando-no"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-respiraciones-profundas-para-calmar-la-mente-antes-de-dormir-embarazada-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bien/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ortopedica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-alternativas-naturales-para-combatir-el-insomnio-durante-el-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el/",
+      "reason": "stuffed-variant:consejos::alternativas-naturales-para-combatir-el-insomnio"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-antialergica-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-compacta-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/cuidado/como-consejos-para-desinfectar-almohadas-prenatales-despues-del-parto-y-errores-comunes-que-danan-la-estructura-de-almohadas-prenatales-con-ayuda-de-como-combinar-estilo-y-proteccion-con-fundas-decora/",
+      "reason": "stuffed-variant:cuidado::desinfectar-almohadas-prenatales-despues-del-parto"
+    },
+    {
+      "path": "/consejos/como-usar-almohadas-corporales-para-lograr-un-sueno-reparador-embarazada-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejo/",
+      "reason": "stuffed-variant:consejos::usar-almohadas-corporales-para-lograr-un"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ajustable-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-sin-estr/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-desarmable-de-espuma-de-memoria-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-escuchar-musica-relajante-para-mejorar-el-sueno-e/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ergonomica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ortopedica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-crear-habitos-saludables-de-sueno-durante-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-embarazad/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-antialergica-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/cuidado/como-como-guardar-una-almohada-prenatal-cuando-no-se-esta-usando-y-como-almacenar-correctamente-tu-almohada-de-embarazo-con-ayuda-de-como-cambiar-la-funda-de-una-almohada-tipo-u-para-embarazadas/",
+      "reason": "stuffed-variant:cuidado::guardar-una-almohada-prenatal-cuando-no"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-em/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-compacta-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-rutinas-nocturnas-que-ayudan-a-relajarte-en-el-embarazo-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para-embaraz/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ajustable-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-como-conciliar-el-sueno-rapido-durante-el-embarazo-sin-medicamentos-y-efectos-del-mal-descanso-en-el-embarazo-y-como-prevenirlos-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar/",
+      "reason": "stuffed-variant:consejos::conciliar-el-sueno-rapido-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-desarmable-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/cuidado/como-usar-fundas-protectoras-para-mantener-tu-almohada-como-nueva-y-mantener-tu-almohada-fresca-y-libre-de-humedad-durante-el-embarazo-con-ayuda-de-fundas-impermeables-protegen-realmente-tu-alm/",
+      "reason": "stuffed-variant:cuidado::usar-fundas-protectoras-para-mantener-tu"
+    },
+    {
+      "path": "/consejos/como-dormir-del-lado-izquierdo-y-sus-beneficios-para-embarazadas-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-embarazada-sin-e/",
+      "reason": "stuffed-variant:consejos::dormir-del-lado-izquierdo-y-sus"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-multiusos-de-gel-refrigerante-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-tomar-banos-tibios-antes-de-dormir-durante/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ergonomica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-beneficios-de-las-infusiones-relajantes-en-el-e/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/cuidado/como-lavar-correctamente-una-almohada-para-embarazadas-sin-danarla-y-como-almacenar-correctamente-tu-almohada-de-embarazo-con-ayuda-de-cuantas-fundas-necesitas-para-una-almohada-de-cuerpo-completo/",
+      "reason": "stuffed-variant:cuidado::lavar-correctamente-una-almohada-para-embarazadas"
+    },
+    {
+      "path": "/consejos/como-horarios-ideales-para-acostarse-durante-el-embarazo-y-como-mantener-la-calma-si-no-puedes-dormir-bien-embarazada-usando-tecnicas-como-como-usar-aceites-esenciales-para-dormir-mejor-en-el-embarazo/",
+      "reason": "stuffed-variant:consejos::horarios-ideales-para-acostarse-durante-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-antialergica-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-crear-un-ambiente-ideal-para-dormir-profundamente-embarazada-y-cuidados-personales-nocturnos-para-embarazadas-primerizas-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienestar-en-emba/",
+      "reason": "stuffed-variant:consejos::crear-un-ambiente-ideal-para-dormir"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-compacta-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-evitar-el-insomnio-durante-el-embarazo-con-tecnicas-naturales-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-ejercicios-suaves-antes-de-dormir-ideales-para/",
+      "reason": "stuffed-variant:consejos::evitar-el-insomnio-durante-el-embarazo"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-ajustable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-desarmable-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-mejores-posiciones-para-dormir-en-el-tercer-trimestre-del-embarazo-y-que-evitar-antes-de-dormir-para-descansar-mejor-en-el-embarazo-usando-tecnicas-como-visualizaciones-positivas-para-dormir-emba/",
+      "reason": "stuffed-variant:consejos::mejores-posiciones-para-dormir-en-el"
+    },
+    {
+      "path": "/tipos-de-almohadas/guia-completa-de-almohada-tipo-cuna-multiusos-de-fibras-naturales-para-embarazadas/",
+      "reason": "matrix-variant:cuna"
+    },
+    {
+      "path": "/consejos/como-dormir-mejor-en-el-embarazo-con-rutinas-relajantes-antes-de-acostarse-y-consejos-para-reducir-la-ansiedad-nocturna-en-el-embarazo-usando-tecnicas-como-rituales-nocturnos-que-promueven-el-bienesta/",
+      "reason": "stuffed-variant:consejos::dormir-mejor-en-el-embarazo-con"
+    }
+  ]
+}

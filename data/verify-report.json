@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-11T15:18:11.030Z",
+  "wpTotal": 674,
+  "wp200Ok": 674,
+  "wpFailures": [],
+  "metaMismatches": [],
+  "imagesChecked": 891,
+  "imageFailures": [],
+  "hubsChecked": 22,
+  "hubFailures": [],
+  "redirectsChecked": 8,
+  "redirectFailures": [],
+  "bfsReachable": 580,
+  "bfsUnreachableIndexable": [],
+  "orphanNewArticles": [],
+  "sitemapUrlCount": 338,
+  "sitemapErrors": []
+}
