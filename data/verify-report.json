@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-11T15:18:11.030Z",
+  "checkedAt": "2026-12-11T16:48:20.228Z",
   "wpTotal": 674,
   "wp200Ok": 674,
   "wpFailures": [],
   "metaMismatches": [],
-  "imagesChecked": 891,
+  "imagesChecked": 910,
   "imageFailures": [],
-  "hubsChecked": 22,
+  "hubsChecked": 36,
   "hubFailures": [],
   "redirectsChecked": 8,
   "redirectFailures": [],
-  "bfsReachable": 580,
+  "bfsReachable": 1088,
   "bfsUnreachableIndexable": [],
   "orphanNewArticles": [],
-  "sitemapUrlCount": 338,
+  "sitemapUrlCount": 815,
   "sitemapErrors": []
 }
