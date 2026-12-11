@@ -1,0 +1,54 @@
+{
+  "id": "dp-0448",
+  "type": "informational",
+  "category": "embarazo",
+  "cluster": "embarazo-salud",
+  "slug": "prueba-glucosa-embarazo-osullivan-curva-larga",
+  "title": "Prueba de glucosa en el embarazo: O'Sullivan y curva larga",
+  "metaTitle": "Prueba de glucosa en el embarazo: O'Sullivan y curva larga",
+  "metaDescription": "Guía clara y actualizada sobre curva de glucosa en el embarazo: respuesta directa, pasos prácticos, tabla resumen y preguntas frecuentes en español.",
+  "quickAnswer": "La curva de glucosa en el embarazo detecta la diabetes gestacional entre las semanas 24 y 28. El test de O'Sullivan inicial (50 g, sin ayuno) es normal por debajo de 140 mg/dL a la hora. Si supera ese límite, se indica la curva larga en ayunas para confirmar o descartar el diagnóstico.",
+  "keyPoints": [
+    "El cribado rutinario se realiza entre las semanas 24 y 28, o en el primer trimestre si hay factores de riesgo.",
+    "El test de O'Sullivan no requiere ayuno previo: mide la glucemia una hora tras beber 50 gramos de glucosa.",
+    "Un resultado elevado en el O'Sullivan no diagnostica diabetes gestacional; indica que hace falta la curva larga.",
+    "La curva larga de 3 horas (100 g) exige de 8 a 14 horas de ayuno y reposo durante las extracciones."
+  ],
+  "tocAuto": true,
+  "bodyHtml": "<h2 id=\"que-es-curva-glucosa-embarazo\">¿Qué es la curva de glucosa en el embarazo y cuándo se hace?</h2>\n<p>La <strong>curva de glucosa en el embarazo</strong> es una prueba rutinaria que evalúa cómo procesa tu organismo el azúcar durante la gestación. Su propósito es detectar a tiempo la diabetes gestacional, una alteración metabólica temporal que suele avanzar sin síntomas evidentes.</p>\n<p>En el segundo trimestre, las hormonas placentarias pueden reducir la eficacia de la insulina. Por ello, organizaciones como el Colegio Estadounidense de Obstetras y Ginecólogos (ACOG) recomiendan el cribado universal entre las semanas 24 y 28.</p>\n<p>Si existen factores de riesgo —como diabetes gestacional previa, familiares directos con diabetes o índice de masa corporal elevado—, el obstetra puede adelantar el estudio al primer trimestre. Este examen forma parte de tus controles prenatales habituales, junto al análisis del <a href=\"/embarazo/factor-rh-negativo-embarazo-vacuna-antid/\">factor Rh negativo en el embarazo</a> o la <a href=\"/embarazo/prueba-estreptococo-b-embarazo-cultivo-pauta/\">prueba del estreptococo B</a> en la recta final.</p>\n\n<h2 id=\"test-osullivan-valores-normales\">Test de O'Sullivan: cómo funciona y valores normales</h2>\n<p>En España y gran parte de Latinoamérica predomina el protocolo en dos pasos. El primero es el test de O'Sullivan, un cribado sencillo que no exige ayuno ni dieta especial previa: bebes una solución con 50 gramos de glucosa y te extraen sangre exactamente una hora después.</p>\n<p>Para el <strong>test de O'Sullivan, los valores normales</strong> se sitúan por debajo de 140 mg/dL (7,8 mmol/L) tras esa hora, aunque algunos laboratorios usan cortes de 135 mg/dL o 130 mg/dL. Si tu cifra queda por debajo del límite de tu centro, no necesitas pruebas adicionales.</p>\n\n<h3 id=\"que-pasa-si-sale-alterada\">¿Qué pasa si sale alterada la prueba del azúcar inicial?</h3>\n<p>Es muy normal preguntarse <strong>qué pasa si sale alterada la prueba del azúcar</strong> y sentir inquietud al ver un resultado alto. Sin embargo, un O'Sullivan elevado no equivale a tener diabetes gestacional; simplemente actúa como filtro preventivo para realizar un análisis más preciso.</p>\n<p>Según recoge MedlinePlus, aproximadamente dos de cada tres mujeres que pasan a la segunda prueba obtienen cifras normales. El paso siguiente consiste en confirmar el resultado mediante la curva larga.</p>\n\n<h2 id=\"curva-larga-glucosa-preparacion-ayunas\">Curva larga de glucosa: preparación, ayunas y valores de referencia</h2>\n<p>En la <strong>curva larga de glucosa, la preparación y las ayunas</strong> resultan clave para obtener datos fiables. Los días previos debes mantener tu alimentación habitual, sin restringir carbohidratos por tu cuenta, y consultar con tu médico si tomas medicamentos que alteren la glucemia.</p>\n<p>Tanto para la curva larga clásica (100 g en tres horas) como para la prueba de un paso (75 g en dos horas), necesitas acudir con un ayuno de entre 8 y 14 horas, bebiendo solo pequeños sorbos de agua. Dormir bien la noche anterior te ayudará a tolerar mejor la mañana sin comer; si la barriga ya te incomoda al acostarte, te servirá repasar <a href=\"/curiosidades/como-colocar-las-almohadas-en-el-embarazo-descubre-la-forma-correcta-de-dormir/\">cómo colocar las almohadas en el embarazo para dormir mejor</a>.</p>\n<p>Durante la curva de tres horas se toma una muestra basal en ayunas, ingieres 100 gramos de glucosa y repites la extracción a la hora, a las dos y a las tres horas. Con los criterios de Carpenter-Coustan avalados por ACOG, se confirma diabetes gestacional cuando dos o más valores igualan o superan el límite.</p>\n\n<table>\n  <thead>\n    <tr>\n      <th>Prueba</th>\n      <th>Ayuno</th>\n      <th>Carga</th>\n      <th>Criterio alterado</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Test de O'Sullivan</td>\n      <td>No</td>\n      <td>50 g (1 h)</td>\n      <td>1 h: ≥ 140 mg/dL (o ≥ 135 mg/dL)</td>\n    </tr>\n    <tr>\n      <td>Curva larga (2 pasos)</td>\n      <td>8–14 h</td>\n      <td>100 g (3 h)</td>\n      <td>Ayunas ≥ 95 | 1 h ≥ 180 | 2 h ≥ 155 | 3 h ≥ 140 mg/dL (≥ 2 valores)</td>\n    </tr>\n    <tr>\n      <td>Curva de 1 paso</td>\n      <td>8–14 h</td>\n      <td>75 g (2 h)</td>\n      <td>Ayunas ≥ 92 | 1 h ≥ 180 | 2 h ≥ 153 mg/dL (≥ 1 valor)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3 id=\"resultados-diabetes-gestacional\">¿Cómo se maneja si se confirma la diabetes gestacional?</h3>\n<p>Cuando la curva confirma diabetes gestacional, el tratamiento comienza con alimentación equilibrada, reparto adecuado de hidratos, ejercicio moderado adaptado y mediciones capilares de glucosa en casa. Si no basta para alcanzar los objetivos, el especialista indicará insulina u otra terapia segura para proteger tu salud y el crecimiento del bebé.</p>\n\n<h2 id=\"consejos-tolerar-liquido-glucosa\">Consejos para tolerar el líquido de glucosa sin mareos ni náuseas</h2>\n<p>Beber un jarabe muy concentrado con el estómago vacío puede resultar pesado. Estos <strong>consejos para tolerar el líquido de glucosa</strong> te ayudarán a completar el examen sin contratiempos:</p>\n<ul>\n  <li><strong>Pídelo bien frío:</strong> si el laboratorio refrigera los frascos, tómalo frío para suavizar su dulzor intenso.</li>\n  <li><strong>Bebe a sorbos pausados:</strong> tómate los minutos permitidos para terminarlo sin apurarte y evitar náuseas.</li>\n  <li><strong>Permanece sentada en reposo:</strong> caminar entre extracciones consume azúcar muscular y puede distorsionar la prueba.</li>\n  <li><strong>Avisa ante cualquier malestar:</strong> si vomitas o sientes mareo intenso, comunícalo de inmediato al personal sanitario.</li>\n</ul>\n\n<div class=\"callout-tip\">\n  <p><strong>Consejo práctico para el día de la prueba:</strong> lleva un desayuno saludable en tu bolso (como yogur natural, frutos secos o pan integral) para comer justo tras la última extracción, además de algo para leer durante la espera.</p>\n  <p>Es común notar que el bebé se mueve más tras el pico dulce; si luego quieres ayudarlo a relajarse o descansar al volver a casa, consulta trucos sobre <a href=\"/curiosidades/como-calmar-a-un-bebe-en-el-vientre-trucos-que-funcionan/\">cómo calmar a un bebé en el vientre</a> y apoya tu cuerpo con <a href=\"/curiosidades/como-colocar-el-cojin-de-lactancia-para-dormir-embarazada-descubre-los-mejores-tips/\">el cojín de lactancia para dormir embarazada</a>.</p>\n</div>",
+  "faqs": [
+    {
+      "a": "Sí, tanto en el ayuno previo de 8 a 14 horas como durante el desarrollo de la prueba puedes tomar pequeños sorbos de agua natural sin gas. Debes evitar café, té, infusiones, jugos, refrescos, caramelos o chicles incluso sin azúcar, ya que podrían estimular la respuesta digestiva y alterar los valores reales de glucemia en sangre.",
+      "q": "¿Puedo beber agua antes o durante la curva larga de glucosa?"
+    },
+    {
+      "a": "Si vomitas el jarabe antes de completar los análisis, el cuerpo no habrá absorbido la dosis completa de glucosa y el resultado perdería validez clínica. Avisa enseguida al personal de enfermería para que te atiendan, te ayuden a recuperarte y coordinen una nueva cita o una alternativa diagnóstica indicada por tu obstetra.",
+      "q": "¿Qué pasa si vomito el líquido de la prueba de glucosa?"
+    },
+    {
+      "a": "En la mayoría de las mujeres, los niveles de glucosa vuelven a la normalidad poco después del nacimiento del bebé al expulsar la placenta. Sin embargo, haberla padecido eleva el riesgo futuro de diabetes tipo 2, por lo que ACOG recomienda realizar una prueba de control entre las 4 y 12 semanas posteriores al parto y revisiones periódicas.",
+      "q": "¿La diabetes gestacional desaparece después del parto?"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pruebas de glucemia durante el embarazo: MedlinePlus enciclopedia médica",
+      "url": "https://medlineplus.gov/spanish/ency/article/007562.htm"
+    },
+    {
+      "title": "Gestational Diabetes | ACOG",
+      "url": "https://www.acog.org/womens-health/faqs/gestational-diabetes"
+    }
+  ],
+  "internalLinks": [
+    "/curiosidades/como-calmar-a-un-bebe-en-el-vientre-trucos-que-funcionan/",
+    "/curiosidades/como-colocar-el-cojin-de-lactancia-para-dormir-embarazada-descubre-los-mejores-tips/",
+    "/curiosidades/como-colocar-las-almohadas-en-el-embarazo-descubre-la-forma-correcta-de-dormir/",
+    "/embarazo/prueba-estreptococo-b-embarazo-cultivo-pauta/",
+    "/embarazo/factor-rh-negativo-embarazo-vacuna-antid/"
+  ],
+  "requiresImage": false,
+  "datePublished": "2026-12-11T16:39:13Z",
+  "dateModified": "2026-12-11T16:39:13Z",
+  "words": 1169
+}
