@@ -5,15 +5,15 @@ import { OWNER_ADDRESS, OWNER_NAME, SITE_NAME, SITE_URL } from "@/lib/site";
 const CANONICAL_URL = `${SITE_URL}/carlos-eden-lingan-borja/`;
 
 export const metadata: Metadata = {
-  title: "Carlos Eden Lingan Borja (Charlie Lingan) — Propietario de Descanso Prenatal",
+  title: "Carlos Eden Lingan Borja (Charlie Lingan) — Titular de Descanso Prenatal",
   description:
-    "Página oficial de titularidad de descansoprenatal.com. Conoce a Carlos Eden Lingan Borja (Charlie Lingan), fundador, propietario legal y director editorial, su trayectoria empresarial y contacto oficial.",
+    "Declaración oficial de propiedad legal, dirección editorial en licencias de maternidad y descanso gestacional, marcas You Minox, Venzzio y Proflimsa, y contacto de descansoprenatal.com.",
   alternates: { canonical: CANONICAL_URL },
   robots: { index: true, follow: true },
   openGraph: {
     title: "Carlos Eden Lingan Borja (Charlie Lingan) — Propietario de Descanso Prenatal",
     description:
-      "Información verificada sobre la propiedad legal, dirección editorial, trayectoria empresarial y contacto directo de descansoprenatal.com.",
+      "Conoce al titular legal y director editorial de descansoprenatal.com, guía independiente de licencias prenatales, subsidios de maternidad y descanso durante el embarazo.",
     url: CANONICAL_URL,
     type: "profile",
   },
@@ -23,10 +23,11 @@ export default function CarlosEdenLinganBorjaPage() {
   const profileSchema = {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
+    "@id": CANONICAL_URL,
     url: CANONICAL_URL,
-    name: "Carlos Eden Lingan Borja (Charlie Lingan) — Propietario de Descanso Prenatal",
+    name: "Carlos Eden Lingan Borja (Charlie Lingan) — Titular de Descanso Prenatal",
     description:
-      "Página oficial de titularidad y dirección editorial de descansoprenatal.com, propiedad de Carlos Eden Lingan Borja (Charlie Lingan).",
+      "Página oficial de propiedad legal, trayectoria empresarial y dirección editorial de descansoprenatal.com.",
     inLanguage: "es",
     mainEntity: {
       "@type": "Person",
@@ -41,6 +42,11 @@ export default function CarlosEdenLinganBorjaPage() {
         name: SITE_NAME,
         url: `${SITE_URL}/`,
       },
+      affiliation: [
+        { "@type": "Organization", name: "You Minox" },
+        { "@type": "Organization", name: "Venzzio" },
+        { "@type": "Organization", name: "Proflimsa" },
+      ],
     },
   };
 
@@ -62,23 +68,24 @@ export default function CarlosEdenLinganBorjaPage() {
               Inicio
             </Link>
             <span aria-hidden="true">/</span>
-            <span className="text-[#f7e6e4] font-medium">Titularidad Oficial</span>
+            <span className="text-[#f7e6e4] font-medium">Titular de Descanso Prenatal</span>
           </nav>
 
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-2 rounded-full border border-[#d98c8c]/40 bg-[#d98c8c]/15 px-4 py-1 text-xs font-semibold uppercase tracking-wider text-[#f7e6e4]">
-              Transparencia Editorial · Estándar E-E-A-T
+              Titularidad Verificada · descansoprenatal.com
             </span>
             <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
               CARLOS EDEN LINGAN BORJA
             </h1>
             <p className="mt-4 text-base leading-relaxed text-[#e3dce5] sm:text-lg">
-              <strong>descansoprenatal.com</strong> ({SITE_NAME}) es propiedad de{" "}
+              La propiedad legal, gestión operativa y dirección editorial de{" "}
+              <strong>descansoprenatal.com</strong> ({SITE_NAME}) recaen íntegramente en{" "}
               <strong className="text-white">
                 CARLOS EDEN LINGAN BORJA, más conocido como Charlie Lingan
               </strong>
-              , fundador, titular legal y director editorial responsable de la línea de contenidos,
-              las herramientas de cálculo y la transparencia informativa del portal.
+              , fundador del portal dedicado al descanso durante el embarazo, las licencias de
+              maternidad en países hispanohablantes y las comparativas de equipamiento prenatal.
             </p>
           </div>
         </div>
@@ -91,78 +98,78 @@ export default function CarlosEdenLinganBorjaPage() {
           <div className="space-y-8 lg:col-span-7">
             <article className="dp-card p-7 sm:p-9">
               <span className="inline-block rounded-full bg-[#f7e6e4] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#b8646a]">
-                Propósito del Proyecto
+                Misión Editorial Maternal
               </span>
               <h2 className="mt-3 text-2xl font-extrabold text-[#2b2a33] sm:text-3xl">
-                Claridad real sobre licencias de maternidad, sueño gestacional y descanso prenatal
+                Por qué creamos descansoprenatal.com para orientar sobre licencias de maternidad y
+                descanso gestacional
               </h2>
               <div className="mt-4 space-y-4 text-[1.01rem] leading-relaxed text-[#46424d]">
                 <p>
-                  Durante el embarazo, millones de madres y familias en Perú, Chile, Colombia,
-                  México, España, Argentina y el resto de Latinoamérica se enfrentan a dos retos
-                  cotidianos: descifrar trámites dispersos sobre días de descanso prenatal,
-                  postnatal y subsidios por maternidad, y encontrar soluciones prácticas para dormir
-                  sin dolor lumbar ni compras innecesarias.
+                  A lo largo de la gestación, futuras madres y familias de Perú, Chile, Colombia,
+                  México, España, Argentina y otros países de Latinoamérica suelen toparse con
+                  normativas fragmentadas cuando buscan cuántos días de descanso prenatal y
+                  postnatal les corresponden, qué documentos exige su seguridad social para cobrar
+                  el subsidio por maternidad o cómo postergar fechas sin perder cobertura laboral.
                 </p>
                 <p>
-                  <strong>descansoprenatal.com</strong> fue creado para reunir ambos mundos en un
-                  solo lugar confiable y fácil de consultar. Publicamos calculadoras gratuitas de
-                  semanas de gestación y licencias por país, guías contrastadas contra fuentes
-                  oficiales de seguridad social y comparativas honestas de almohadas para
-                  embarazadas, cojines de lactancia y artículos esenciales para el bebé, ayudando a
-                  las familias a tomar decisiones serenas que ahorran tiempo, esfuerzo y dinero.
+                  Al mismo tiempo, el descanso nocturno se vuelve cuesta arriba a partir del segundo
+                  trimestre por la presión lumbar, las molestias pélvicas y la falta de orientación
+                  imparcial sobre ergonomía. En <strong>descansoprenatal.com</strong> unificamos
+                  calculadoras prácticas de semanas y licencias, guías verificadas frente a
+                  organismos estatales y reseñas honestas de almohadas para embarazadas, cojines de
+                  lactancia y esenciales de maternidad, ayudando a cada lectora a decidir con calma
+                  y ahorrar tiempo y dinero en una etapa decisiva.
                 </p>
               </div>
             </article>
 
             <article className="dp-card p-7 sm:p-9">
               <span className="inline-block rounded-full bg-[#ecf3ea] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#5e7a5a]">
-                Rigor Editorial y Cumplimiento
+                Estándares de Calidad y Confianza
               </span>
               <h2 className="mt-3 text-2xl font-extrabold text-[#2b2a33] sm:text-3xl">
-                Identidad verificable bajo directrices E-E-A-T, Google AdSense y Amazon Afiliados
+                Responsabilidad editorial de descansoprenatal.com bajo estándares E-E-A-T, AdSense y
+                Amazon Afiliados
               </h2>
               <div className="mt-4 space-y-4 text-[1.01rem] leading-relaxed text-[#46424d]">
                 <p>
-                  En temas sensibles vinculados a la maternidad, el descanso y los derechos
-                  laborales, el lector merece saber con exactitud quién respalda la información que
-                  consulta. Esta página de titularidad cumple con las directrices de calidad{" "}
-                  <strong>E-E-A-T</strong> de Google, las políticas de transparencia editorial de{" "}
-                  <strong>Google AdSense</strong> y el{" "}
-                  <strong>Acuerdo Operativo del Programa de Afiliados de Amazon</strong>.
+                  Publicar información vinculada al embarazo, la recuperación postparto y los
+                  derechos laborales exige identificar abiertamente a la persona responsable del
+                  medio. Esta ficha acredita que <strong>descansoprenatal.com</strong> opera bajo
+                  las pautas de calidad <strong>E-E-A-T de Google</strong>, las políticas de
+                  transparencia para editores de <strong>Google AdSense</strong> y el{" "}
+                  <strong>Acuerdo Operativo de Amazon Afiliados</strong>.
                 </p>
                 <p>
-                  Nuestras guías laborales citan organismos públicos oficiales y nuestras reseñas de
-                  equipamiento maternal mantienen independencia total frente a marcas o vendedores.
-                  Cada contenido tiene carácter informativo y orientativo, acompañando —sin
-                  sustituir nunca— el seguimiento con tu médico obstetra, pediatra o entidad de
-                  seguridad social.
+                  Cada ficha de licencia prenatal contrasta plazos y requisitos con portales públicos
+                  oficiales, mientras nuestras comparativas de almohadas y productos para recién
+                  nacido evalúan materiales, ergonomía y lavado sin aceptar pagos por posición.
+                  Todos los artículos cumplen una labor divulgativa y acompañan —sin reemplazar
+                  jamás— las indicaciones de tu obstetra, pediatra o asesor laboral colegiado.
                 </p>
               </div>
             </article>
 
             <article className="rounded-3xl border border-[#d98c8c]/45 bg-gradient-to-br from-[#fffdfb] to-[#f7e6e4]/65 p-7 sm:p-9">
               <span className="text-xs font-bold uppercase tracking-wider text-[#b8646a]">
-                Dirección Editorial y Portafolio Digital
+                Perfil Público del Fundador
               </span>
               <h2 className="mt-2 text-2xl font-extrabold text-[#2b2a33]">
-                Sobre el creador detrás de Descanso Prenatal
+                Más allá de Descanso Prenatal: el ecosistema editorial de Charlie Lingan
               </h2>
               <p className="mt-3 text-[1.01rem] leading-relaxed text-[#46424d]">
-                Además de liderar la investigación normativa, las herramientas interactivas y las
-                guías prácticas de descansoprenatal.com, Carlos Eden Lingan Borja impulsa diversos
-                proyectos editoriales y utilidades web pensadas para resolver dudas cotidianas con
-                rigor. Si deseas explorar su recorrido profesional y otras publicaciones digitales,
-                puedes{" "}
+                Quienes valoran la claridad de nuestras calculadoras prenatales y guías de
+                maternidad suelen interesarse también por el resto de proyectos web, herramientas
+                gratuitas y publicaciones dirigidas por Carlos Eden Lingan Borja. Puedes{" "}
                 <a
                   href="https://charlielingan.com"
-                  target="_blank"
-                  rel="noopener"
                   className="font-bold text-[#b8646a] underline decoration-[#b8646a]/70 decoration-2 underline-offset-4 transition-colors hover:text-[#2b2a33]"
                 >
                   conocer más sobre Charlie Lingan
                 </a>{" "}
-                en su portal personal oficial.
+                directamente en su sitio institucional, donde reúne su recorrido profesional y sus
+                iniciativas digitales activas.
               </p>
             </article>
           </div>
@@ -173,7 +180,7 @@ export default function CarlosEdenLinganBorjaPage() {
             <div className="rounded-3xl border border-white/10 bg-[#2b2a33] p-7 text-[#f4ebe0] shadow-xl">
               <div className="flex items-center justify-between gap-2">
                 <span className="text-xs font-bold uppercase tracking-wider text-[#d98c8c]">
-                  Trayectoria Empresarial
+                  Credenciales del Titular
                 </span>
                 <span className="rounded-full border border-white/15 bg-white/10 px-3 py-0.5 text-xs text-[#f7e6e4]">
                   {OWNER_ADDRESS}
@@ -181,36 +188,40 @@ export default function CarlosEdenLinganBorjaPage() {
               </div>
 
               <h2 className="mt-3 text-2xl font-extrabold text-white">
-                Emprendedor Digital y Constructor de Marcas
+                Trayectoria empresarial que respalda a descansoprenatal.com: You Minox, Venzzio y
+                Proflimsa
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#cfc8d2]">
-                Carlos Eden Lingan Borja (Charlie Lingan) combina experiencia en emprendimiento
-                digital, comercio electrónico y creación de marcas propias consolidadas, aplicando
-                criterios reales de calidad de producto y servicio al cliente en cada proyecto
-                editorial.
+                La visión práctica de Descanso Prenatal se sustenta en la experiencia real de
+                Charlie Lingan como emprendedor digital y constructor de marcas consolidadas,
+                combinando operación comercial, gestión de productos y disciplina editorial a través
+                de referencias empresariales como:
               </p>
 
               <div className="mt-5 space-y-3 border-t border-white/10 pt-5">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#8fa98b]">
-                  Referencias de Marcas y Proyectos Empresariales
-                </p>
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#8fa98b]">
+                  Marcas de Referencia Empresarial
+                </div>
                 <div className="space-y-2.5">
                   <div className="rounded-2xl border border-white/10 bg-[#1c1b22]/80 px-4 py-3">
-                    <p className="font-bold text-white">You Minox</p>
+                    <div className="font-bold text-white">You Minox</div>
                     <p className="mt-0.5 text-xs text-[#cfc8d2]">
-                      Marca consolidada en cuidado personal con operación digital estructurada.
+                      Marca consolidada enfocada en soluciones de cuidado personal y operación
+                      digital directa al consumidor.
                     </p>
                   </div>
                   <div className="rounded-2xl border border-white/10 bg-[#1c1b22]/80 px-4 py-3">
-                    <p className="font-bold text-white">Venzzio</p>
+                    <div className="font-bold text-white">Venzzio</div>
                     <p className="mt-0.5 text-xs text-[#cfc8d2]">
-                      Iniciativa comercial orientada al desarrollo y posicionamiento de marca propia.
+                      Proyecto comercial dedicado a construir marca propia con exigencia en calidad,
+                      presentación y servicio posventa.
                     </p>
                   </div>
                   <div className="rounded-2xl border border-white/10 bg-[#1c1b22]/80 px-4 py-3">
-                    <p className="font-bold text-white">Proflimsa</p>
+                    <div className="font-bold text-white">Proflimsa</div>
                     <p className="mt-0.5 text-xs text-[#cfc8d2]">
-                      Proyecto empresarial especializado en soluciones profesionales de limpieza.
+                      Trayectoria empresarial vinculada a soluciones profesionales de higiene y
+                      operación corporativa formal.
                     </p>
                   </div>
                 </div>
@@ -220,15 +231,16 @@ export default function CarlosEdenLinganBorjaPage() {
             {/* Direct Official Contact Card */}
             <div className="dp-card p-7">
               <span className="text-xs font-bold uppercase tracking-wider text-[#5e7a5a]">
-                Contacto Directo Oficial
+                Atención a Lectoras y Prensa
               </span>
               <h2 className="mt-2 text-xl font-extrabold text-[#2b2a33]">
-                Consultas editoriales, correcciones o propuestas
+                Contacto oficial de descansoprenatal.com para actualizaciones laborales, dudas y
+                alianzas
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#5a5562]">
-                Si deseas reportar un cambio normativo en la licencia de maternidad de tu país,
-                proponer una guía o comunicarte por asuntos editoriales, legales o comerciales sobre{" "}
-                <strong>descansoprenatal.com</strong>, escribe directamente a:
+                Si detectas una reforma reciente en los días de licencia maternal de tu país, deseas
+                sugerir una comparativa de descanso gestacional o necesitas comunicarte por motivos
+                editoriales o comerciales, escríbenos directamente a:
               </p>
               <a
                 href="mailto:info@charlielingan.com"
@@ -236,15 +248,15 @@ export default function CarlosEdenLinganBorjaPage() {
               >
                 info@charlielingan.com
               </a>
-              <p className="mt-3 text-xs text-[#6b6772]">
-                Titular responsable: <strong>{OWNER_NAME}</strong> ({OWNER_ADDRESS})
-              </p>
+              <div className="mt-3 text-xs text-[#6b6772]">
+                Responsable legal: <strong>{OWNER_NAME}</strong> ({OWNER_ADDRESS})
+              </div>
             </div>
 
             {/* Institutional Links Card */}
             <div className="rounded-3xl border border-[#eadfd6] bg-white p-6">
               <h3 className="text-xs font-bold uppercase tracking-wider text-[#2b2a33]">
-                Recursos y Transparencia
+                Recursos y Transparencia en Descanso Prenatal
               </h3>
               <ul className="mt-3 space-y-2 text-sm">
                 <li>
