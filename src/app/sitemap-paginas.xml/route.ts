@@ -10,6 +10,7 @@ const STATIC_PAGES = [
   "/herramientas/calculadora-descanso-prenatal/",
   "/herramientas/encuentra-tu-almohada/",
   "/sobre-nosotros/",
+  "/carlos-eden-lingan-borja/",
   "/aviso-medico-laboral/",
   "/aviso-de-afiliados/",
   "/privacy-policy/",

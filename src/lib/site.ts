@@ -4,7 +4,7 @@ export const SITE_TAGLINE =
   "Guía experta en descanso durante el embarazo, almohadas prenatales, licencias de maternidad y cuidados del bebé.";
 
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_ADDRESS = "Lima, Perú";
 export const OWNER_EMAIL = "info@charlielingan.com";
 export const AUTHOR_NAME = "Charlie Lingan";

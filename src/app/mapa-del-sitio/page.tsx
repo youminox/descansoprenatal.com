@@ -76,6 +76,11 @@ export default function HtmlSitemapPage() {
                 </li>
               ))}
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="text-[#b8646a] hover:underline">
+                  Propietario Oficial: Carlos Eden Lingan Borja
+                </Link>
+              </li>
+              <li>
                 <Link href="/author/charlie-lingan/" className="text-[#b8646a] hover:underline">
                   Autor: Charlie Lingan
                 </Link>

@@ -24,7 +24,7 @@ export default function Footer() {
             prenatales, licencias de maternidad por país, lactancia y cuidados del recién nacido.
           </p>
           <p className="mt-4 text-xs text-[#aba3b0] leading-relaxed">
-            Titular: <strong className="text-white">{OWNER_NAME}</strong> · {OWNER_ADDRESS} ·{" "}
+            {OWNER_ADDRESS} ·{" "}
             <a href={`mailto:${OWNER_EMAIL}`} className="underline hover:text-[#d98c8c]">
               {OWNER_EMAIL}
             </a>
@@ -118,7 +118,16 @@ export default function Footer() {
             obstetra, pediatra ni asesoría legal oficial. En calidad de Afiliado de Amazon,
             obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.
           </p>
-          <p className="shrink-0">© {new Date().getFullYear()} {SITE_NAME}</p>
+          <p className="shrink-0">
+            © {new Date().getFullYear()} {SITE_NAME}. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#f7e6e4] underline decoration-[#d98c8c]/70 underline-offset-4 transition-colors hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
+          </p>
         </div>
       </div>
     </footer>
