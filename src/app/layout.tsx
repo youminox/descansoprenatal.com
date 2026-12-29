@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
 import ClientEffects from "@/components/ClientEffects";
 import DescansoChatWidget from "@/components/DescansoChatWidget";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -97,6 +98,7 @@ export default function RootLayout({
         <SmoothScroll />
         <ClientEffects />
         <DescansoChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
