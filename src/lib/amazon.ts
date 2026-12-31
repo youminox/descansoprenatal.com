@@ -5,6 +5,7 @@ export type AmazonStoreRegion = "ES" | "US";
 
 export interface AmazonProductRecommendation {
   id: string;
+  asinES?: string;
   badge: string;
   title: string;
   subtitle: string;

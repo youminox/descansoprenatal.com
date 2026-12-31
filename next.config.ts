@@ -23,6 +23,10 @@ const nextConfig: NextConfig = {
   },
   images: {
     unoptimized: true,
+    remotePatterns: [
+      { protocol: "https", hostname: "m.media-amazon.com" },
+      { protocol: "https", hostname: "images-na.ssl-images-amazon.com" },
+    ],
   },
   async redirects() {
     const categoryRedirects = ACTIVE_CATEGORIES.flatMap((cat) => [

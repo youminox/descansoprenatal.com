@@ -312,6 +312,7 @@ export default function HomePage() {
       {/* Contextual Amazon Selection */}
       <div className="wrap">
         <AmazonAffiliateBox
+          variant="showcase"
           products={getContextualRecommendations("tipos-de-almohadas")}
           heading="Almohadas prenatales más buscadas en Amazon"
           subtitle="Compara formatos en U, en C y cuña abdominal según tu cama y tu trimestre."

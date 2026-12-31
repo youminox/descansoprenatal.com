@@ -17,6 +17,13 @@ const SITE = "https://descansoprenatal.com";
 const SOURCE_DOMAIN = "descansoprenatal.com";
 const ALLOWED_MODELS = ["gpt-4o-mini", "gpt-4o"];
 
+const AMAZON_TAG_ES = "charlielingan-21";
+const AMAZON_TAG_US = "charlielingan-20";
+const AMAZON_PRODUCTS_ENDPOINT = SUPABASE_URL
+  ? `${SUPABASE_URL.replace(/\/+$/, "")}/functions/v1/amazon-products`
+  : "https://ehwjvuhbimqakvzqbvvg.supabase.co/functions/v1/amazon-products";
+const AMAZON_SEARCH_TIMEOUT_MS = 2200;
+
 interface ArticleRow {
   slug: string;
   title: string;
@@ -37,6 +44,243 @@ interface ArticleCard {
   readTime: string;
   excerpt: string;
 }
+
+interface CuratedProduct {
+  id: string;
+  badge: string;
+  title: string;
+  subtitle: string;
+  categoryType: "pillow" | "nursing" | "pregnancy" | "bag" | "baby-sleep" | "stroller";
+  queryES: string;
+  queryUS: string;
+  ctaLabel: string;
+  keywords: string[];
+}
+
+interface LiveAmazonItem {
+  asin?: string;
+  title?: string | null;
+  detail_page_url?: string | null;
+  image_large_url?: string | null;
+  image_medium_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  availability_type?: string | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  fetched_at?: string | null;
+}
+
+interface RecommendedProductCard {
+  id: string;
+  asin: string | null;
+  badge: string;
+  title: string;
+  subtitle: string;
+  url: string;
+  image_url: string | null;
+  price_display: string | null;
+  list_price_display: string | null;
+  savings_percentage: number | null;
+  in_stock: boolean;
+  is_out_of_stock: boolean;
+  live: boolean;
+  region: "ES" | "US";
+  cta_label: string;
+  fetched_at: string | null;
+}
+
+// Curated catalog mirroring src/lib/amazon.ts (no invented prices/ASINs)
+const CURATED_CATALOG: CuratedProduct[] = [
+  {
+    id: "almohada-u-cuerpo-completo",
+    badge: "Soporte integral 360°",
+    title: "Almohada de Embarazo en Forma de U (Cuerpo Completo)",
+    subtitle:
+      "Acompaña espalda, barriga y rodillas al mismo tiempo para cambiar de lado sin mover el cojín.",
+    categoryType: "pillow",
+    queryES: "almohada embarazo forma U funda algodon lavable",
+    queryUS: "U shaped pregnancy pillow washable cotton cover",
+    ctaLabel: "Ver opciones en Amazon",
+    keywords: [
+      "almohada", "almohadas", "cojin", "forma u", "en u", "cuerpo completo", "dormir",
+      "lado", "izquierdo", "tercer trimestre", "espalda", "cadera", "rodillas", "barriga",
+      "cama", "sueno", "insomnio", "lumbar",
+    ],
+  },
+  {
+    id: "almohada-c-ergonomica",
+    badge: "Ideal para camas medianas",
+    title: "Almohada Prenatal en Forma de C",
+    subtitle:
+      "Libera espacio en la cama compartida mientras sostiene cabeza, abdomen y piernas alineadas.",
+    categoryType: "pillow",
+    queryES: "almohada embarazada forma C ergonomica",
+    queryUS: "C shaped maternity body pillow pregnancy",
+    ctaLabel: "Ver opciones en Amazon",
+    keywords: [
+      "almohada", "almohadas", "cojin", "forma c", "en c", "ergonomica", "dormir",
+      "lado", "izquierdo", "tercer trimestre", "segundo trimestre", "cadera", "lumbar",
+      "cama", "sueno",
+    ],
+  },
+  {
+    id: "cuna-abdominal-compacta",
+    badge: "Compacta y portátil",
+    title: "Cuña Abdominal de Espuma Viscoelástica",
+    subtitle:
+      "Soporte puntual debajo de la barriga o en la zona lumbar, fácil de llevar de viaje.",
+    categoryType: "pillow",
+    queryES: "almohada cuna embarazo barriga viscoelastica",
+    queryUS: "pregnancy wedge pillow memory foam belly support",
+    ctaLabel: "Ver opciones en Amazon",
+    keywords: [
+      "cuna abdominal", "almohada cuna", "viscoelastica", "compacta", "viaje", "barriga",
+      "lumbar", "almohada", "dormir", "lado", "tercer trimestre",
+    ],
+  },
+  {
+    id: "extractor-leche-electrico",
+    badge: "Regreso al trabajo",
+    title: "Extractor de Leche Eléctrico Doble o Manos Libres",
+    subtitle:
+      "Pensado para crear banco de leche en casa o extraer con discreción durante la jornada laboral.",
+    categoryType: "nursing",
+    queryES: "extractor de leche electrico doble manos libres",
+    queryUS: "wearable double electric breast pump BPA free",
+    ctaLabel: "Ver extractores en Amazon",
+    keywords: [
+      "extractor", "sacaleches", "leche", "lactancia", "banco de leche", "pecho",
+      "electrico", "manos libres", "trabajo",
+    ],
+  },
+  {
+    id: "cojin-lactancia-ergonomico",
+    badge: "Postura sin tensión",
+    title: "Cojín de Lactancia Firme con Funda de Algodón",
+    subtitle:
+      "Eleva al bebé a la altura del pecho evitando sobrecargar cuello, hombros y muñecas.",
+    categoryType: "nursing",
+    queryES: "cojin de lactancia ergonomico funda algodon",
+    queryUS: "ergonomic nursing pillow removable cotton cover",
+    ctaLabel: "Ver cojines en Amazon",
+    keywords: [
+      "cojin de lactancia", "lactancia", "dar pecho", "amamantar", "postura", "bebe", "cojin",
+    ],
+  },
+  {
+    id: "bolsas-almacenamiento-leche",
+    badge: "Banco de leche seguro",
+    title: "Bolsas Esterilizadas para Conservar Leche Materna",
+    subtitle:
+      "Cierre doble hermético y escala graduada para congelar tomas en porciones exactas.",
+    categoryType: "nursing",
+    queryES: "bolsas almacenamiento leche materna cierre doble",
+    queryUS: "breast milk storage bags double zipper BPA free",
+    ctaLabel: "Ver bolsas en Amazon",
+    keywords: [
+      "bolsas", "almacenamiento", "congelar", "leche materna", "banco de leche", "lactancia",
+    ],
+  },
+  {
+    id: "faja-prenatal-soporte",
+    badge: "Alivio lumbar y pélvico",
+    title: "Faja Prenatal de Soporte Abdominal Ajustable",
+    subtitle: "Distribuye el peso del abdomen al caminar o pasar varias horas de pie.",
+    categoryType: "pregnancy",
+    queryES: "faja embarazo soporte lumbar abdominal transpirable",
+    queryUS: "maternity belly support band breathable",
+    ctaLabel: "Ver fajas en Amazon",
+    keywords: [
+      "faja", "soporte abdominal", "dolor lumbar", "pelvico", "pubalgia", "caminar", "espalda baja",
+    ],
+  },
+  {
+    id: "pelota-parto-antirreventon",
+    badge: "Preparación al parto",
+    title: "Pelota de Parto y Pilates Antirreventón (65 cm)",
+    subtitle:
+      "Ayuda a movilizar la pelvis en el tercer trimestre y aliviar molestias lumbares sentada.",
+    categoryType: "pregnancy",
+    queryES: "pelota pilates embarazo parto 65 cm antirreventon",
+    queryUS: "birthing ball pregnancy exercise ball anti burst",
+    ctaLabel: "Ver pelotas en Amazon",
+    keywords: [
+      "pelota", "pilates", "parto", "pelvis", "ejercicios", "preparacion", "dilatacion",
+    ],
+  },
+  {
+    id: "bolso-maternal-organizador",
+    badge: "Listo para la clínica",
+    title: "Mochila o Bolso Maternal con Cambiador y Bolsillos Térmicos",
+    subtitle:
+      "Organiza la ropa del bebé, documentación y básicos de parto en compartimentos accesibles.",
+    categoryType: "bag",
+    queryES: "mochila maternal hospital cambiador impermeable",
+    queryUS: "diaper bag backpack hospital maternity changing pad",
+    ctaLabel: "Ver bolsos en Amazon",
+    keywords: [
+      "bolso", "mochila", "maleta", "hospital", "clinica", "parto", "cambiador", "maternal",
+    ],
+  },
+  {
+    id: "cuna-colecho-regulable",
+    badge: "Descanso nocturno seguro",
+    title: "Cuna de Colecho con Laterales de Malla Transpirable",
+    subtitle:
+      "Facilita las tomas nocturnas manteniendo al bebé en su propia superficie firme y segura.",
+    categoryType: "baby-sleep",
+    queryES: "cuna colecho regulable malla transpirable bebe",
+    queryUS: "bedside bassinet sleeper breathable mesh adjustable",
+    ctaLabel: "Ver cunas en Amazon",
+    keywords: [
+      "cuna", "colecho", "moises", "bebe", "recien nacido", "sueno seguro", "dormir bebe",
+    ],
+  },
+  {
+    id: "vigilabebes-video-sin-wifi",
+    badge: "Tranquilidad sin cortes",
+    title: "Monitor Vigilabebés con Pantalla y Visión Nocturna",
+    subtitle:
+      "Supervisa siestas y noches con conexión privada estable y sensor de temperatura ambiente.",
+    categoryType: "baby-sleep",
+    queryES: "vigilabebes camara pantalla sin wifi vision nocturna",
+    queryUS: "video baby monitor no wifi night vision temperature",
+    ctaLabel: "Ver monitores en Amazon",
+    keywords: [
+      "vigilabebes", "monitor", "camara", "pantalla", "vision nocturna", "siestas", "bebe",
+    ],
+  },
+  {
+    id: "saco-dormir-bebe-algodon",
+    badge: "Alternativa segura a mantas",
+    title: "Saco de Dormir para Bebé en Algodón (TOG 0.5 / 1.0 / 2.5)",
+    subtitle:
+      "Mantiene una temperatura estable toda la noche sin mantas sueltas en la cuna.",
+    categoryType: "baby-sleep",
+    queryES: "saco de dormir bebe algodon TOG cremallera doble",
+    queryUS: "baby sleep sack cotton wearable blanket two way zipper",
+    ctaLabel: "Ver sacos en Amazon",
+    keywords: [
+      "saco", "saco de dormir", "tog", "manta", "bebe", "cuna", "frio", "sueno seguro",
+    ],
+  },
+  {
+    id: "mochila-portabebes-ergonomica",
+    badge: "Porteo ergonómico en M",
+    title: "Mochila Portabebés Ergonómica Ajustable",
+    subtitle:
+      "Permite llevar al recién nacido cerca con manos libres y soporte lumbar para los padres.",
+    categoryType: "stroller",
+    queryES: "mochila portabebes ergonomica recien nacido transpirable",
+    queryUS: "ergonomic baby carrier newborn lumbar support breathable",
+    ctaLabel: "Ver portabebés en Amazon",
+    keywords: [
+      "portabebes", "porteo", "fular", "paseo", "mochila ergonomica", "recien nacido",
+    ],
+  },
+];
 
 function calculateCostUsd(model: string, promptTokens: number, completionTokens: number): number {
   if (model.includes("mini")) {
@@ -69,6 +313,296 @@ function extractTokens(text: string): string[] {
         .filter((w) => w.length >= 3 && !STOPWORDS.has(w))
     )
   );
+}
+
+function buildAmazonSearchUrl(queryES: string, queryUS: string, region: "ES" | "US"): string {
+  if (region === "ES") {
+    return `https://www.amazon.es/s?k=${encodeURIComponent(queryES)}&tag=${AMAZON_TAG_ES}`;
+  }
+  return `https://www.amazon.com/s?k=${encodeURIComponent(queryUS)}&tag=${AMAZON_TAG_US}`;
+}
+
+function ensureTagOnUrl(rawUrl: string | null | undefined, fallbackUrl: string, tag: string): string {
+  if (!rawUrl) return fallbackUrl;
+  try {
+    const parsed = new URL(rawUrl);
+    if (!parsed.searchParams.get("tag")) {
+      parsed.searchParams.set("tag", tag);
+    }
+    return parsed.toString();
+  } catch {
+    return fallbackUrl;
+  }
+}
+
+const PRODUCT_INTENT_SIGNALS = [
+  "almohada", "almohadas", "cojin", "cojines", "amazon", "comprar", "precio", "precios",
+  "recomienda", "recomiendas", "recomendacion", "mejor", "mejores", "comparativa", "marca",
+  "marcas", "extractor", "sacaleches", "cuna", "colecho", "vigilabebes", "monitor", "bolso",
+  "mochila", "maleta", "hospital", "faja", "pelota", "pilates", "saco", "portabebes", "porteo",
+  "dormir", "lado", "cadera", "lumbar", "espalda", "tercer trimestre", "lactancia", "leche",
+];
+
+const PURE_LABOR_SIGNALS = [
+  "licencia", "subsidio", "essalud", "mtpe", "imss", "chileatiende", "anses", "iess",
+  "mintrabajo", "permiso postnatal", "cuantos dias dura", "descanso prenatal en",
+];
+
+function selectCuratedProducts(
+  userMessage: string,
+  matchedArticles: ArticleCard[],
+  limit = 3
+): CuratedProduct[] {
+  const normalizedMsg = norm(userMessage);
+  if (!normalizedMsg) return [];
+
+  const hasProductSignal = PRODUCT_INTENT_SIGNALS.some((kw) => normalizedMsg.includes(kw));
+  const hasExplicitBuyOrGear = [
+    "almohada", "cojin", "amazon", "comprar", "precio", "extractor", "sacaleches",
+    "cuna", "colecho", "vigilabebes", "bolso", "mochila", "faja", "pelota", "saco", "portabebes",
+  ].some((kw) => normalizedMsg.includes(kw));
+
+  const isPureLaborQuery =
+    PURE_LABOR_SIGNALS.some((kw) => normalizedMsg.includes(kw)) && !hasExplicitBuyOrGear;
+
+  if (!hasProductSignal || isPureLaborQuery) {
+    return [];
+  }
+
+  const articleHints = norm(
+    matchedArticles.map((a) => `${a.category} ${a.title}`).join(" ")
+  );
+
+  const scored = CURATED_CATALOG.map((item) => {
+    let score = 0;
+    for (const kw of item.keywords) {
+      if (normalizedMsg.includes(kw)) {
+        score += kw.includes(" ") ? 5 : 3;
+      } else if (articleHints.includes(kw)) {
+        score += 1;
+      }
+    }
+    // Strong boost for explicit U / C / wedge pillow requests
+    if (
+      item.id === "almohada-u-cuerpo-completo" &&
+      (/\ben u\b|\bforma u\b|\bforma de u\b/.test(normalizedMsg) ||
+        normalizedMsg.includes("almohada"))
+    ) {
+      score += 4;
+    }
+    if (
+      item.id === "almohada-c-ergonomica" &&
+      (/\ben c\b|\bforma c\b|\bforma de c\b/.test(normalizedMsg) ||
+        normalizedMsg.includes("almohada"))
+    ) {
+      score += 4;
+    }
+    if (
+      item.id === "cuna-abdominal-compacta" &&
+      (normalizedMsg.includes("cuna") || normalizedMsg.includes("compacta"))
+    ) {
+      score += 4;
+    }
+    return { item, score };
+  })
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score);
+
+  if (scored.length === 0 && hasExplicitBuyOrGear) {
+    return CURATED_CATALOG.slice(0, limit);
+  }
+
+  return scored.slice(0, limit).map((s) => s.item);
+}
+
+async function fetchLiveSearchES(keywords: string): Promise<LiveAmazonItem[]> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), AMAZON_SEARCH_TIMEOUT_MS);
+  try {
+    const res = await fetch(AMAZON_PRODUCTS_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "search",
+        country: "ES",
+        partner_tag: AMAZON_TAG_ES,
+        keywords,
+        limit: 2,
+      }),
+      signal: controller.signal,
+    });
+    if (!res.ok) return [];
+    const data = await res.json().catch(() => null);
+    if (!data || data.ok !== true || data.live !== true || !Array.isArray(data.results)) {
+      return [];
+    }
+    return data.results as LiveAmazonItem[];
+  } catch {
+    return [];
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function resolveRecommendedProducts(
+  selected: CuratedProduct[],
+  region: "ES" | "US"
+): Promise<RecommendedProductCard[]> {
+  if (selected.length === 0) return [];
+
+  const toFallbackCard = (item: CuratedProduct): RecommendedProductCard => ({
+    id: item.id,
+    asin: null,
+    badge: item.badge,
+    title: item.title,
+    subtitle: item.subtitle,
+    url: buildAmazonSearchUrl(item.queryES, item.queryUS, region),
+    image_url: null,
+    price_display: null,
+    list_price_display: null,
+    savings_percentage: null,
+    in_stock: false,
+    is_out_of_stock: false,
+    live: false,
+    region,
+    cta_label: item.ctaLabel,
+    fetched_at: null,
+  });
+
+  // Never invent prices or call ES API for US users
+  if (region !== "ES") {
+    return selected.map(toFallbackCard);
+  }
+
+  const nowIso = new Date().toISOString();
+  const queryKeys = selected.map((item) => `all:${item.queryES.trim().toLowerCase()}`);
+
+  // 1) Fast lookup in amazon_search_cache
+  const searchCacheByKey = new Map<string, LiveAmazonItem[]>();
+  try {
+    const { data: cachedSearchRows } = await supabase
+      .from("amazon_search_cache")
+      .select("query_key, items")
+      .eq("country", "ES")
+      .eq("partner_tag", AMAZON_TAG_ES)
+      .in("query_key", queryKeys)
+      .gt("expires_at", nowIso);
+
+    for (const row of cachedSearchRows || []) {
+      if (row.query_key && Array.isArray(row.items) && row.items.length > 0) {
+        searchCacheByKey.set(String(row.query_key), row.items as LiveAmazonItem[]);
+      }
+    }
+  } catch {
+    // Silent fallback
+  }
+
+  // 2) Parallel live lookup via amazon-products (timeout 2200ms) for uncached queries
+  const missingItems = selected.filter(
+    (item) => !searchCacheByKey.has(`all:${item.queryES.trim().toLowerCase()}`)
+  );
+  if (missingItems.length > 0) {
+    const liveSettled = await Promise.allSettled(
+      missingItems.map(async (item) => {
+        const results = await fetchLiveSearchES(item.queryES);
+        return { key: `all:${item.queryES.trim().toLowerCase()}`, results };
+      })
+    );
+    for (const res of liveSettled) {
+      if (res.status === "fulfilled" && res.value.results.length > 0) {
+        searchCacheByKey.set(res.value.key, res.value.results);
+      }
+    }
+  }
+
+  // 3) Optionally hydrate latest price/availability from amazon_products_cache for discovered ASINs
+  const candidateAsins = Array.from(
+    new Set(
+      Array.from(searchCacheByKey.values())
+        .flat()
+        .map((it) => String(it.asin || "").toUpperCase())
+        .filter((a) => /^[A-Z0-9]{10}$/.test(a))
+    )
+  );
+  const productsCacheByAsin = new Map<string, LiveAmazonItem>();
+  if (candidateAsins.length > 0) {
+    try {
+      const { data: cachedProductRows } = await supabase
+        .from("amazon_products_cache")
+        .select(
+          "asin, title, detail_page_url, image_large_url, image_medium_url, price_display, list_price_display, savings_percentage, availability_type, fetched_at"
+        )
+        .eq("country", "ES")
+        .eq("partner_tag", AMAZON_TAG_ES)
+        .in("asin", candidateAsins)
+        .gt("expires_at", nowIso);
+
+      for (const row of cachedProductRows || []) {
+        const avail = String(row.availability_type || "").toUpperCase();
+        const isOut =
+          avail === "OUT_OF_STOCK" ||
+          avail === "UNAVAILABLE" ||
+          avail === "PREORDER_UNAVAILABLE";
+        const inStock =
+          !isOut &&
+          (avail === "IN_STOCK" || avail === "IN_STOCK_SCARCE" || Boolean(row.price_display));
+        productsCacheByAsin.set(String(row.asin).toUpperCase(), {
+          ...row,
+          in_stock: inStock,
+          is_out_of_stock: isOut,
+        });
+      }
+    } catch {
+      // Silent fallback
+    }
+  }
+
+  // 4) Assemble deduplicated cards with silent fallback to curated catalog
+  const usedAsins = new Set<string>();
+  return selected.map((curated) => {
+    const key = `all:${curated.queryES.trim().toLowerCase()}`;
+    const candidates = searchCacheByKey.get(key) || [];
+    const hydrated = candidates.map((c) => {
+      const asin = String(c.asin || "").toUpperCase();
+      return (asin && productsCacheByAsin.get(asin)) || c;
+    });
+
+    const picked =
+      hydrated.find((c) => c.asin && !usedAsins.has(c.asin) && c.in_stock && !c.is_out_of_stock) ||
+      hydrated.find((c) => c.asin && !usedAsins.has(c.asin)) ||
+      null;
+
+    if (!picked || !picked.asin) {
+      return toFallbackCard(curated);
+    }
+
+    usedAsins.add(picked.asin);
+    const fallbackUrl = buildAmazonSearchUrl(curated.queryES, curated.queryUS, "ES");
+    const isOutOfStock = Boolean(picked.is_out_of_stock);
+    const inStock = Boolean(picked.in_stock) && !isOutOfStock;
+
+    return {
+      id: curated.id,
+      asin: picked.asin,
+      badge: curated.badge,
+      title: picked.title ? String(picked.title).slice(0, 120) : curated.title,
+      subtitle: curated.subtitle,
+      url: ensureTagOnUrl(picked.detail_page_url, fallbackUrl, AMAZON_TAG_ES),
+      image_url: picked.image_large_url || picked.image_medium_url || null,
+      price_display: picked.price_display || null,
+      list_price_display: picked.list_price_display || null,
+      savings_percentage:
+        typeof picked.savings_percentage === "number" && picked.savings_percentage > 0
+          ? picked.savings_percentage
+          : null,
+      in_stock: inStock,
+      is_out_of_stock: isOutOfStock,
+      live: true,
+      region: "ES",
+      cta_label: curated.ctaLabel,
+      fetched_at: picked.fetched_at || nowIso,
+    };
+  });
 }
 
 let catalogCache: { at: number; rows: ArticleRow[] } | null = null;
@@ -178,7 +712,9 @@ Deno.serve(async (req: Request) => {
             .eq("id", body.session_id)
             .maybeSingle();
           if (sRow) {
-            const urls = Array.isArray(sRow.clicked_urls) ? [...sRow.clicked_urls, targetUrl] : [targetUrl];
+            const urls = Array.isArray(sRow.clicked_urls)
+              ? [...sRow.clicked_urls, targetUrl]
+              : [targetUrl];
             await supabase
               .from("descansoprenatal_chat_sessions")
               .update({ clicks_count: (sRow.clicks_count || 0) + 1, clicked_urls: urls.slice(-20) })
@@ -191,8 +727,10 @@ Deno.serve(async (req: Request) => {
 
     if (!config.is_enabled) {
       return jsonResp({
-        reply: "El asistente se encuentra temporalmente desactivado. Puedes explorar nuestras guías desde el menú superior.",
+        reply:
+          "El asistente se encuentra temporalmente desactivado. Puedes explorar nuestras guías desde el menú superior.",
         recommended_articles: [],
+        recommended_products: [],
         suggested_options: [],
       });
     }
@@ -200,6 +738,8 @@ Deno.serve(async (req: Request) => {
     const userMessage = String(body.message || "").trim().slice(0, 800);
     if (!userMessage) return jsonResp({ error: "Mensaje vacío" }, 400);
 
+    const region: "ES" | "US" =
+      String(body.region || "ES").trim().toUpperCase() === "US" ? "US" : "ES";
     const visitorId = String(body.visitor_id || "anon").slice(0, 120);
     const pageUrl = String(body.page_url || `${SITE}/`).slice(0, 500);
     const userAgent = (req.headers.get("user-agent") || "").slice(0, 300);
@@ -220,6 +760,7 @@ Deno.serve(async (req: Request) => {
         reply:
           "Hoy hemos alcanzado el límite diario de consultas del asistente. Puedes usar nuestras calculadoras y guías gratuitas en el menú superior.",
         recommended_articles: [],
+        recommended_products: [],
         suggested_options: [],
       });
     }
@@ -263,6 +804,7 @@ Deno.serve(async (req: Request) => {
         reply:
           "Llegamos al máximo de mensajes para esta conversación. Te invitamos a revisar nuestras guías detalladas en el sitio o iniciar una nueva consulta más tarde.",
         recommended_articles: [],
+        recommended_products: [],
         suggested_options: [],
       });
     }
@@ -293,13 +835,27 @@ Deno.serve(async (req: Request) => {
     }
     if (history.length === 0) history.push({ role: "user", content: userMessage });
 
-    // Search site catalog for relevant articles
+    // Search site catalog for relevant articles + enrich recommended products in parallel
     const catalog = await loadCatalog();
     const matched = findMatchingArticles(catalog, userMessage, 3);
+    const curatedSelected = selectCuratedProducts(userMessage, matched, 3);
+    const recommendedProducts = await resolveRecommendedProducts(curatedSelected, region);
+
     const catalogContext =
       matched.length > 0
         ? matched.map((a) => `- ${a.title} (${a.url})`).join("\n")
         : "- Calculadora de descanso prenatal (https://descansoprenatal.com/herramientas/calculadora-descanso-prenatal/)\n- Calculadora de semanas de embarazo (https://descansoprenatal.com/herramientas/calculadora-semanas-de-embarazo/)";
+
+    const productContext =
+      recommendedProducts.length > 0
+        ? `\nProductos de Amazon (${region === "ES" ? "Amazon.es" : "Amazon.com"}) que mostraremos en tarjetas debajo de tu respuesta (NUNCA inventes precios):\n` +
+          recommendedProducts
+            .map(
+              (p) =>
+                `- ${p.title} (${p.badge})${p.live && p.region === "ES" && p.price_display ? ` · Precio verificado hoy: ${p.price_display}` : ""}`
+            )
+            .join("\n")
+        : "";
 
     const systemPrompt = `Eres la Asistente Editorial IA de Descanso Prenatal (${SITE}).
 Responde SIEMPRE en español claro, cálido, empático y conciso (máximo 2-3 párrafos breves).
@@ -307,8 +863,9 @@ Reglas obligatorias:
 1. NUNCA emitas diagnósticos médicos ni prescribas medicamentos.
 2. Ante cualquier consulta clínica, síntoma de embarazo/posparto o duda sobre el bebé, añade siempre una recomendación breve de consultar con su médico obstetra, matrona o pediatra.
 3. Ante consultas sobre licencias de maternidad, descanso prenatal/postnatal o subsidios, recuerda verificar siempre los requisitos vigentes ante la entidad oficial de su país (EsSalud/MTPE, ChileAtiende/DT, EPS/Mintrabajo, IMSS, Seguridad Social, ANSES o IESS).
-4. Apóyate en las guías disponibles del sitio cuando sean relevantes:
-${catalogContext}
+4. NUNCA inventes precios ni disponibilidad de productos. Si hay productos recomendados abajo, invita brevemente a revisar las tarjetas con enlaces directos a Amazon.
+5. Apóyate en las guías disponibles del sitio cuando sean relevantes:
+${catalogContext}${productContext}
 ${config.custom_instructions ? `\nInstrucciones adicionales:\n${config.custom_instructions}` : ""}
 
 Devuelve EXCLUSIVAMENTE un objeto JSON válido con estas claves:
@@ -318,7 +875,7 @@ Devuelve EXCLUSIVAMENTE un objeto JSON válido con estas claves:
 }`;
 
     let replyText =
-      "Gracias por tu consulta. Te recomiendo explorar las guías recomendadas aquí abajo y confirmar cualquier duda clínica o laboral con tu obstetra o la entidad oficial de tu país.";
+      "Gracias por tu consulta. Te recomiendo explorar las guías y opciones recomendadas aquí abajo y confirmar cualquier duda clínica o laboral con tu obstetra o la entidad oficial de tu país.";
     let suggestedOptions: string[] = [
       "¿Qué almohada prenatal conviene más?",
       "Calcular mi descanso prenatal",
@@ -372,6 +929,7 @@ Devuelve EXCLUSIVAMENTE un objeto JSON válido con estas claves:
         role: "assistant",
         content: replyText,
         recommended_articles: matched,
+        recommended_products: recommendedProducts,
         suggested_options: suggestedOptions,
         model: activeModel,
         prompt_tokens: promptTokens,
@@ -414,6 +972,7 @@ Devuelve EXCLUSIVAMENTE un objeto JSON válido con estas claves:
       session_id: sessionId,
       reply: replyText,
       recommended_articles: matched,
+      recommended_products: recommendedProducts,
       suggested_options: suggestedOptions,
       model: activeModel,
     });
@@ -423,6 +982,7 @@ Devuelve EXCLUSIVAMENTE un objeto JSON válido con estas claves:
         reply:
           "Tuvimos un inconveniente momentáneo al procesar tu consulta. Inténtalo nuevamente o explora nuestras guías desde el menú principal.",
         recommended_articles: [],
+        recommended_products: [],
         suggested_options: [],
         error: String(err),
       },
