@@ -40,25 +40,7 @@ export function buildAmazonUrl(
 }
 
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") {
-    return "ES";
-  }
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      lang === "es-es" ||
-      tz.startsWith("Europe/")
-    ) {
-      return "ES";
-    }
-    return "US";
-  } catch {
-    return "ES";
-  }
+  return "ES";
 }
 
 // ============================================================================
